@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official portal of the Government of Tamil Nadu — services, schemes, documents, and citizen information.">
+  <title>Government of Tamil Nadu | Official Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <!-- LCP: hero + first slide only; other slides lazy-loaded in markup -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1920&q=80">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1600&q=75">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="#home" class="brand-mini" aria-label="Government of Tamil Nadu — Home">
+        <img class="brand-mini__logo" src="https://upload.wikimedia.org/wikipedia/commons/8/81/TamilNadu_Logo.svg" width="48" height="48" alt="Government of Tamil Nadu" decoding="async" fetchpriority="high">
+        <span>Government of Tamil Nadu</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#tourism">Tourism</a>
+        <a href="#documents">Documents</a>
+        <a href="#schemes">Schemes</a>
+        <a href="#acts">Acts</a>
+        <a href="#contact">Contact</a>
+        <a href="#footer">Footer</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile primary" aria-hidden="true">
+      <div class="container">
+        <a href="#home">Home</a>
+        <a href="#tourism">Tourism</a>
+        <a href="#documents">Documents</a>
+        <a href="#schemes">Schemes</a>
+        <a href="#acts">Acts</a>
+        <a href="#contact">Contact</a>
+        <a href="#footer">Footer</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          id="hero-bg-img"
+          class="hero__bg-img"
+          src="culture.avif"
+          alt="Temples, Bharatanatyam dance, Festivals and Coastal beauty collage"
+          fetchpriority="high"
+          decoding="async">
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <img class="hero__logo-img" src="https://upload.wikimedia.org/wikipedia/commons/8/81/TamilNadu_Logo.svg" width="160" height="160" alt="Government of Tamil Nadu emblem" decoding="async" fetchpriority="high">
+        <h1 id="hero-title">Government of Tamil Nadu</h1>
+        <p class="hero__subtitle">Official Citizen Portal — Services, Schemes &amp; Heritage</p>
+      </div>
+      <p class="hero__scroll-hint" aria-hidden="true">Scroll to explore</p>
+    </section>
+
+    <section id="tourism" class="section" aria-labelledby="tourism-heading">
+      <div class="container">
+        <div class="section__head reveal section__head--tourism">
+          <h2 id="tourism-heading">Tourism</h2>
+          <p>Discover temples, UNESCO sites, hill stations, and cultural experiences across Tamil Nadu.</p>
+        </div>
+
+
+        <div class="cards-grid cards-grid--tourism">
+          <div class="flip-card flip-card--tourism reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <img src="assets/mahabalipuram.avif">
+                <div class="card-front-overlay">
+                  <h3>Mahabalipuram</h3>
+                  <p>Shore Temple</p>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <p>UNESCO World Heritage site known for its Pallava dynasty architecture and rock-cut temples.</p>
+                <button type="button" class="btn-view">View More</button>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card flip-card--tourism reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <img src="assets/viswa-v-YcPnl2EMtj8-unsplash.jpg" alt="Ooty Hills" class="card-front-img" loading="lazy">
+                <div class="card-front-overlay">
+                  <h3>Ooty Hills</h3>
+                  <p>Hill Station</p>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <p>Queen of Hill Stations, offering lush tea gardens, nature trails, and eco-tourism.</p>
+                <button type="button" class="btn-view">View More</button>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card flip-card--tourism reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <img src="assets/kodaikanal.jpg" alt="Kodaikanal Lake" class="card-front-img" loading="lazy">
+                <div class="card-front-overlay">
+                  <h3>Kodaikanal Lake</h3>
+                  <p>Princess of Hills</p>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <p>Famous star-shaped lake, serene landscapes, and beautiful forested valleys.</p>
+                <button type="button" class="btn-view">View More</button>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card flip-card--tourism reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80" alt="Meenakshi Temple Madurai" class="card-front-img" loading="lazy">
+                <div class="card-front-overlay">
+                  <h3>Meenakshi Temple</h3>
+                  <p>Madurai</p>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <p>Historic Hindu temple on the southern bank of the Vaigai River with colorful gopurams.</p>
+                <button type="button" class="btn-view">View More</button>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card flip-card--tourism reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <img src="assets/priya-singh-2sKiVLnfGR8-unsplash.jpg" alt="Rameswaram Temple" class="card-front-img" loading="lazy">
+                <div class="card-front-overlay">
+                  <h3>Rameswaram</h3>
+                  <p>Temple</p>
+                </div>
+              </div>
+              <div class="flip-card__back">
+                <p>Important pilgrimage center known for its Ramanathaswamy Temple and long corridors.</p>
+                <button type="button" class="btn-view">View More</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="documents" class="section" aria-labelledby="documents-heading">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 id="documents-heading">Documents</h2>
+          <p>Orders, circulars, policies, and official publications.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-file-lines" aria-hidden="true"></i><h3>Government Orders</h3></div>
+              <div class="flip-card__back"><p>Latest G.O.s across departments with search and archive access.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-book" aria-hidden="true"></i><h3>Policy Notes</h3></div>
+              <div class="flip-card__back"><p>Policy frameworks, white papers, and sector-specific guidelines.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-bullhorn" aria-hidden="true"></i><h3>Announcements</h3></div>
+              <div class="flip-card__back"><p>Public notices, tenders, and time-bound citizen communications.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-rotate" aria-hidden="true"></i><h3>Circulars</h3></div>
+              <div class="flip-card__back"><p>Department circulars, clarifications, and revised instructions.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-chart-pie" aria-hidden="true"></i><h3>Reports &amp; Budget</h3></div>
+              <div class="flip-card__back"><p>Annual reports, outcome budgets, and performance documents.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="forms" class="section" aria-labelledby="forms-heading">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 id="forms-heading">Forms</h2>
+          <p>Downloadable applications and e-service entry points.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-file-signature" aria-hidden="true"></i><h3>General Applications</h3></div>
+              <div class="flip-card__back"><p>Standard forms for certificates, licences, and departmental services.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-building-columns" aria-hidden="true"></i><h3>Recruitment &amp; Exams</h3></div>
+              <div class="flip-card__back"><p>Application formats for TNPSC, boards, and departmental recruitment.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i><h3>Welfare Schemes</h3></div>
+              <div class="flip-card__back"><p>Scheme-specific forms for subsidies, pensions, and social assistance.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-circle-question" aria-hidden="true"></i><h3>RTI Forms</h3></div>
+              <div class="flip-card__back"><p>Prescribed formats for filing Right to Information requests.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-comments" aria-hidden="true"></i><h3>Grievance Forms</h3></div>
+              <div class="flip-card__back"><p>Chief Minister’s cell and department grievance redressal forms.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schemes" class="section" aria-labelledby="schemes-heading">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 id="schemes-heading">Schemes</h2>
+          <p>Flagship programmes for farmers, women, students, and MSMEs.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-seedling" aria-hidden="true"></i><h3>Agriculture</h3></div>
+              <div class="flip-card__back"><p>Subsidies, crop insurance, and irrigation support for farmers.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-graduation-cap" aria-hidden="true"></i><h3>Education</h3></div>
+              <div class="flip-card__back"><p>Scholarships, laptops, and skill development for students.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-heart-pulse" aria-hidden="true"></i><h3>Health &amp; Welfare</h3></div>
+              <div class="flip-card__back"><p>Insurance, maternal care, and community health initiatives.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-venus" aria-hidden="true"></i><h3>Women &amp; Child</h3></div>
+              <div class="flip-card__back"><p>Self-help groups, child protection, and empowerment programmes.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-briefcase" aria-hidden="true"></i><h3>MSME &amp; Startups</h3></div>
+              <div class="flip-card__back"><p>Credit support, clusters, and entrepreneurship incentives.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="acts" class="section" aria-labelledby="acts-heading">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 id="acts-heading">Acts</h2>
+          <p>Statutes, rules, and regulatory references.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-scale-balanced" aria-hidden="true"></i><h3>State Acts</h3></div>
+              <div class="flip-card__back"><p>Consolidated Tamil Nadu Acts with amendments and chapter navigation.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-gavel" aria-hidden="true"></i><h3>Rules &amp; Notifications</h3></div>
+              <div class="flip-card__back"><p>Subordinate legislation and gazette notifications by department.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-book-open" aria-hidden="true"></i><h3>RTI &amp; Compliance</h3></div>
+              <div class="flip-card__back"><p>Right to Information guidelines and public authority disclosures.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-globe" aria-hidden="true"></i><h3>Central Acts Portal</h3></div>
+              <div class="flip-card__back"><p>Quick links to allied Acts and central rules applicable in the state.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-file-contract" aria-hidden="true"></i><h3>Ordinances</h3></div>
+              <div class="flip-card__back"><p>Promulgations and temporary legislative measures with status.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 id="contact-heading">Contact Directory</h2>
+          <p>Reach ministries, district administration, and helplines.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-users" aria-hidden="true"></i><h3>Council of Ministers</h3></div>
+              <div class="flip-card__back"><p>Portfolios, office addresses, and official contact channels.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-building" aria-hidden="true"></i><h3>Departments</h3></div>
+              <div class="flip-card__back"><p>Secretariat and directorate listings with phone and email.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-map-location-dot" aria-hidden="true"></i><h3>District Collectors</h3></div>
+              <div class="flip-card__back"><p>District-wise administration contacts and control room numbers.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-phone-volume" aria-hidden="true"></i><h3>Emergency Helplines</h3></div>
+              <div class="flip-card__back"><p>Disaster, police, fire, ambulance, and women’s helpline numbers.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-address-card" aria-hidden="true"></i><h3>Public Relations</h3></div>
+              <div class="flip-card__back"><p>Information officer contacts, media coordination, and press desk.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="press" class="section" aria-labelledby="press-heading">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 id="press-heading">Press Releases</h2>
+          <p>Official statements, media briefings, and public communications.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-newspaper" aria-hidden="true"></i><h3>Latest Releases</h3></div>
+              <div class="flip-card__back"><p>Chronological archive with filters by department and topic.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-microphone-lines" aria-hidden="true"></i><h3>Media Resources</h3></div>
+              <div class="flip-card__back"><p>Press kits, high-resolution assets, and accreditation information.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-rss" aria-hidden="true"></i><h3>Subscribe</h3></div>
+              <div class="flip-card__back"><p>Email alerts and RSS feeds for new releases and updates.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-images" aria-hidden="true"></i><h3>Photo Gallery</h3></div>
+              <div class="flip-card__back"><p>Official event photographs and downloadable media packs.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0">
+            <div class="flip-card__inner">
+              <div class="flip-card__front"><i class="fas fa-calendar-days" aria-hidden="true"></i><h3>Events Calendar</h3></div>
+              <div class="flip-card__back"><p>Briefings, launches, and public programmes — dates and venues.</p><button type="button" class="btn-view">View More</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer" role="contentinfo" aria-labelledby="footer-heading">
+    <h2 id="footer-heading" class="visually-hidden">Footer</h2>
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="reveal">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tourism">Tourism</a></li>
+            <li><a href="#documents">Documents</a></li>
+            <li><a href="#forms">Forms</a></li>
+            <li><a href="#schemes">Schemes</a></li>
+            <li><a href="#acts">Acts</a></li>
+            <li><a href="#contact">Contact Directory</a></li>
+            <li><a href="#press">Press Releases</a></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fas fa-location-dot" aria-hidden="true"></i> Fort St. George, Chennai — 600009</li>
+            <li><i class="fas fa-phone" aria-hidden="true"></i> General enquiry: 044-0000-0000</li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i> webadmin[at]tn[dot]gov[dot]in</li>
+          </ul>
+        </div>
+        <div class="reveal site-footer__info">
+          <h3>Info</h3>
+          <p>Content is illustrative for this demo. Verify official information on government sources. Designed for accessibility and Tamil Nadu–inspired branding.</p>
+        </div>
+      </div>
+      <div class="footer-credits">
+        <p>Content owned and maintained by: Government of Tamil Nadu (demo).</p>
+        <p><a href="#">Disclaimer</a><a href="#">Privacy</a><a href="#">Terms of Use</a></p>
+        <p>&copy; <span id="year"></span> Government of Tamil Nadu. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
